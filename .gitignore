@@ -1,0 +1,4 @@
+/bin
+*.wav
+/.env
+/deadzone

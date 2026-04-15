@@ -1,0 +1,108 @@
+=== INSTRUMENTATION ===
+
+🎸 GUITARES
+- Riffs lourds et syncopés, très ancrés dans le funk (influence RHCP / Rage Against The Machine)
+- Palm muting fréquent sur les parties rythmiques
+- Accordage : Drop D ou D standard
+- Tons chauds et saturés, mais jamais trop distordus — la clarté du riff prime
+- Techniques : scratch guitar, riffs staccato, accords ouverts sur les breaks
+- Peu de solos — la guitare reste au service du groove
+
+🥁 BATTERIE
+- Groove funk comme colonne vertébrale (influence James Brown / RATM)
+- Snare claquante et sèche, très en avant dans le mix
+- Kick en doubles croches sur les montées en puissance
+- Hi-hat ouvert sur les parties groovées, fermé sur les parties metal
+- Breaks secs et syncopés, changements de tempo marqués
+- Fills minimalistes mais percutants
+
+🎸 BASSE
+- Rôle central, presque autant que la guitare
+- Jeu slap/pop sur les parties funk
+- Suit le kick sur les parties metal (verrouillage rythmique strict)
+- Son rond et profond, légèrement overdrivé
+- Lignes de basse mélodiques et reconnaissables, pas uniquement rythmiques
+
+🎤 VOIX
+- Chant parlé / crié / rappé — peu de mélodie traditionnelle
+- Registre : baryton grave, voix de gorge, énergie punk
+- Débit variable : flow rapide sur les couplets, scandé sur les refrains
+- Chœurs en unisson sur les refrains (pas d'harmonies complexes)
+- Spoken word sur les ponts et intros
+- Pas d'Auto-Tune, pas de traitement artificiel — voix brute
+
+🎹 CLAVIERS / SAMPLES
+- Quasi absents sur les titres metal
+- Quelques nappes discrètes sur les ponts ou transitions
+- Samples vocaux ou ambiances urbaines possibles en intro
+
+---
+
+=== STRUCTURE TYPE D'UN MORCEAU ===
+
+DURÉE MOYENNE : 3'30 à 5'00
+
+[Intro]          — Riff seul ou voix parlée a cappella (4 à 8 mesures)
+[Couplet 1]      — Groove funk + voix rappée/parlée, dynamique modérée
+[Refrain]        — Montée en puissance, riff metal, voix criée/scandée
+[Couplet 2]      — Même structure que C1, texte plus dense
+[Refrain]        — Identique ou légèrement plus intense
+[Pont / Break]   — Rupture rythmique, spoken word, tension dramatique
+                   Souvent le moment le plus calme ET le plus intense
+[Refrain Final]  — Version augmentée, répété 2-3 fois, décroissant
+[Outro]          — Riff seul ou voix parlée, résolution abrupte
+
+---
+
+=== PARAMÈTRES SONORES ===
+
+TEMPO : 90 à 140 BPM
+  → Parties funk groove : 95-110 BPM
+  → Parties metal : 120-140 BPM
+  → Transitions : ralentissements/accélérations marqués
+
+SIGNATURE RYTHMIQUE : 4/4 majoritaire
+  → Syncopes fréquentes sur les temps 2 et 4
+  → Breaks en 7/8 ou 5/4 possibles sur les ponts
+
+DYNAMIQUE : Très contrastée (soft/loud — quiet/storm)
+  → Passages très groovés et presque funky
+  → Explosions metal soudaines sans transition progressive
+
+TONALITÉ : Mineur naturel / Pentatonique mineur
+  → Couleurs sombres, pas de major pop
+  → Modes : Dorien possible sur les parties funk
+
+MIX :
+  → Basse très présente (pas masquée par les guitares)
+  → Batterie sèche et claquante, peu de reverb
+  → Voix en avant, intelligibilité du texte prioritaire
+  → Pas de production léchée — son "live" et organique privilégié
+  → Légère compression sur l'ensemble, headroom conservé
+
+---
+
+=== INFLUENCES À CROISER ===
+
+PILIERS :
+  - Rage Against The Machine (funk metal rageur, engagement)
+  - Red Hot Chili Peppers (groove, basse funk, énergie)
+  - Faith No More (hybridation des genres, ruptures dynamiques)
+  - Bad Brains (hardcore punk, énergie brute)
+
+COULEUR FRANÇAISE :
+  - No One Is Innocent (metal social français)
+  - Saïan Supa Crew (flow rap, engagement textuel)
+  - Guerilla Poubelle (punk direct et frontal)
+
+---
+
+=== CE QU'IL FAUT ÉVITER ===
+
+❌ Solos de guitare trop longs ou trop techniques (pas un groupe de virtuoses)
+❌ Production trop propre / trop compressée (pas de son radio mainstream)
+❌ Harmonies vocales complexes (pas de chorale)
+❌ Breakdowns djent / metal moderne (pas le bon univers)
+❌ Synthés dominants ou nappes électro
+❌ Tempos uniformes sans ruptures dynamiques
+❌ Grooves trop lisses — la rugosité est une signature
